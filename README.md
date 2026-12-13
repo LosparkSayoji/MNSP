@@ -34,12 +34,6 @@ Add `--no-cuda` to run on CPU, and pass several names to `--dataset` to run them
 configuration and the mean and standard deviation over the repetitions to `./results/<dataset>.txt`. Run
 `python main.py -h` for all options.
 
-Toy examples on small synthetic two-view graphs (no data needed):
-
-```bash
-python toy_multiview_structured_prediction.py
-python toy_multiview_conflicting_views.py
-```
 
 ## Repository structure
 
