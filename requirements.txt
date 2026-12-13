@@ -1,0 +1,6 @@
+torch>=1.10
+numpy
+scipy
+scikit-learn
+matplotlib  # toy examples only
+psutil  # optional: memory statistics in the logs
